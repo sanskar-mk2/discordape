@@ -10,11 +10,17 @@
     "astro": "astro"
   },
   "devDependencies": {
-    "@astrojs/tailwind": "^1.0.0",
-    "@tailwindcss/typography": "^0.5.4",
-    "astro": "^1.1.1"
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "tailwindcss": "^4.3.5"
   },
   "dependencies": {
-    "daisyui": "^2.24.0"
+    "daisyui": "^5.8.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2",
+    "postcss-selector-parser": "^6.1.6"
   }
 }
